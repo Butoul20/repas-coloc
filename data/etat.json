@@ -27,15 +27,6 @@
    "jour": "",
    "faite": false,
    "ajoute": "2026-11-27T16:20:11.769483Z"
-  },
-  {
-   "uid": "fksblxa",
-   "recette": "aubergines-parmigiana",
-   "portions": 3,
-   "par": "Matthieu",
-   "jour": "",
-   "faite": false,
-   "ajoute": "2026-11-27T18:20:37.367Z"
   }
  ],
  "courses": {
@@ -55,6 +46,6 @@
  ],
  "maj": {
   "par": "Matthieu",
-  "le": "2026-12-03T18:59:11.835Z"
+  "le": "2026-12-03T18:59:14.990Z"
  }
 }
