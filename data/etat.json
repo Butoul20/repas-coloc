@@ -20,15 +20,6 @@
    "faitePar": "Matthieu"
   },
   {
-   "uid": "r19ndit",
-   "recette": "gnocchi-polpette",
-   "portions": 4,
-   "par": "Claude",
-   "jour": "",
-   "faite": false,
-   "ajoute": "2026-11-27T16:20:11.769483Z"
-  },
-  {
    "uid": "wh85or8",
    "recette": "pizza-maison",
    "portions": 4,
@@ -64,6 +55,6 @@
  ],
  "maj": {
   "par": "Matthieu",
-  "le": "2026-12-02T11:06:36.076Z"
+  "le": "2026-12-03T18:59:11.835Z"
  }
 }
