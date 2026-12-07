@@ -25,8 +25,9 @@
    "portions": 4,
    "par": "Claude",
    "jour": "",
-   "faite": false,
-   "ajoute": "2026-11-27T16:20:11.769483Z"
+   "faite": true,
+   "ajoute": "2026-11-27T16:20:11.769483Z",
+   "faitePar": "Matthieu"
   },
   {
    "uid": "9y8i1u5",
@@ -88,11 +89,16 @@
    "recette": "pates-cacio-pepe",
    "le": "2026-12-02",
    "par": "Matthieu"
+  },
+  {
+   "recette": "pizza-maison",
+   "le": "2026-12-07",
+   "par": "Matthieu"
   }
  ],
  "maj": {
   "par": "Matthieu",
-  "le": "2026-12-07T20:49:23.268Z"
+  "le": "2026-12-07T20:50:54.610Z"
  },
  "propositions": {
   "le": "2026-12-07T20:46:53.599Z",
