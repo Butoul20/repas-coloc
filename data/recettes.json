@@ -2274,5 +2274,4001 @@
    "page": "https://commons.wikimedia.org/wiki/File:Gnocchi_alla_sorrentina.jpg",
    "credit": "Davide Zambelli · CC BY 3.0"
   }
+ },
+ {
+  "titre": "Bœuf bourguignon",
+  "temps": 180,
+  "difficulte": "Moyen",
+  "tags": [
+   "Bœuf",
+   "Français",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Bœuf à bourguignon",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Lardons",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Champignons de Paris",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Vin rouge",
+    "q": 187.5,
+    "u": "ml"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Farine",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Bouillon de bœuf",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Pâtes",
+    "q": 125,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Coupe la viande en gros cubes, les carottes en rondelles, émince les oignons.",
+   "Fais dorer la viande en plusieurs fois dans l'huile dans une cocotte, réserve.",
+   "Fais revenir lardons et oignons, remets la viande, saupoudre de farine et remue 2 min.",
+   "Verse le vin, ajoute le cube émietté, l'ail, les carottes et de l'eau à hauteur.",
+   "Couvre et laisse mijoter 2 h 30 à feu doux.",
+   "Ajoute les champignons émincés 20 min avant la fin. Sers avec les pâtes."
+  ],
+  "id": "boeuf-bourguignon",
+  "photo": {
+   "url": "images/boeuf-bourguignon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeuf_Bourguignon_Paris_Beaubourg.jpg",
+   "credit": "Asamboi · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Blanquette de dinde",
+  "temps": 70,
+  "difficulte": "Moyen",
+  "tags": [
+   "Français",
+   "Poulet"
+  ],
+  "ingredients": [
+   {
+    "n": "Sauté de dinde",
+    "q": 175,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Champignons de Paris",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Bouillon de volaille",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Jaune d'œuf",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Beurre",
+    "q": 7.5,
+    "u": "g"
+   },
+   {
+    "n": "Farine",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Mets la dinde en morceaux, les carottes en rondelles et l'oignon dans une cocotte, couvre d'eau avec le cube, laisse cuire 45 min.",
+   "Fais cuire le riz.",
+   "Fais sauter les champignons émincés dans un peu de beurre.",
+   "Dans une casserole, fais fondre le reste du beurre, ajoute la farine puis 50 cl de bouillon de cuisson en fouettant.",
+   "Hors du feu, ajoute la crème, le jaune d'œuf et le jus de citron.",
+   "Égoutte la viande et les carottes, mélange avec la sauce et les champignons. Sers avec le riz."
+  ],
+  "id": "blanquette-de-dinde",
+  "photo": {
+   "url": "images/blanquette-de-dinde.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blanquette_de_veau_%C3%A0_l%27ancienne_06.jpg",
+   "credit": "Arnaud 25 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Hachis parmentier",
+  "temps": 60,
+  "difficulte": "Facile",
+  "tags": [
+   "Bœuf",
+   "Four",
+   "Français",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Pommes de terre",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Bœuf haché",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Lait",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Noix de muscade",
+    "q": 0.25,
+    "u": "pincée",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Épluche et coupe les pommes de terre, fais-les cuire 20 min dans l'eau salée.",
+   "Fais revenir l'oignon et l'ail émincés dans l'huile, ajoute la viande et fais-la dorer 8 min. Sale, poivre.",
+   "Écrase les pommes de terre avec le lait chaud, le beurre et la muscade.",
+   "Préchauffe le four à 200 °C.",
+   "Étale la viande dans un plat, recouvre de purée puis d'emmental.",
+   "Enfourne 20 min jusqu'à ce que le dessus soit doré."
+  ],
+  "id": "hachis-parmentier",
+  "photo": {
+   "url": "images/hachis-parmentier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hachis_Parmentier.jpg",
+   "credit": "Leon Brocard · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Poulet basquaise",
+  "temps": 60,
+  "difficulte": "Facile",
+  "tags": [
+   "Poulet",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Hauts de cuisse de poulet",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron vert",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.75,
+    "u": "gousse"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Piment d'Espelette",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Fais dorer les morceaux de poulet dans l'huile dans une cocotte, réserve.",
+   "Fais revenir oignons, poivrons en lanières et ail 10 min.",
+   "Ajoute les tomates, le piment, remets le poulet.",
+   "Couvre et laisse mijoter 35 min.",
+   "Fais cuire le riz et sers avec le poulet et sa sauce."
+  ],
+  "id": "poulet-basquaise",
+  "photo": {
+   "url": "images/poulet-basquaise.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poulet_basquaise_01.jpg",
+   "credit": "Arnaud 25 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Croziflette",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Four",
+   "Français",
+   "Pâtes"
+  ],
+  "ingredients": [
+   {
+    "n": "Crozets",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Lardons",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Reblochon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Vin blanc",
+    "q": 25,
+    "u": "ml"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les crozets 15 min dans l'eau salée.",
+   "Fais revenir l'oignon émincé et les lardons, déglace au vin blanc.",
+   "Préchauffe le four à 200 °C.",
+   "Mélange crozets, lardons et crème dans un plat.",
+   "Coupe le reblochon en deux dans l'épaisseur et pose-le dessus, croûte vers le haut.",
+   "Enfourne 20 min."
+  ],
+  "id": "croziflette"
+ },
+ {
+  "titre": "Tartiflette",
+  "temps": 60,
+  "difficulte": "Facile",
+  "tags": [
+   "Four",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Pommes de terre",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Lardons",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Reblochon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Vin blanc",
+    "q": 25,
+    "u": "ml"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les pommes de terre épluchées 15 min à l'eau, puis coupe-les en rondelles.",
+   "Fais revenir l'oignon et les lardons, déglace au vin blanc.",
+   "Préchauffe le four à 200 °C.",
+   "Mélange pommes de terre, lardons et crème dans un plat.",
+   "Pose le reblochon coupé en deux, croûte vers le haut.",
+   "Enfourne 25 min et sers avec la salade."
+  ],
+  "id": "tartiflette",
+  "photo": {
+   "url": "images/tartiflette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Une_tartiflette_sortie_du_four.jpg",
+   "credit": "Benoît Prieur · CC0"
+  }
+ },
+ {
+  "titre": "Ratatouille",
+  "temps": 60,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Français",
+   "Healthy",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Aubergine",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Courgette",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.75,
+    "u": "gousse"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Herbes de Provence",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 1,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Coupe tous les légumes en dés d'environ 2 cm.",
+   "Fais revenir l'oignon et les poivrons dans l'huile 5 min.",
+   "Ajoute aubergines et courgettes, fais revenir 10 min.",
+   "Ajoute tomates, ail et herbes, couvre et laisse mijoter 30 min.",
+   "Sers avec le riz (encore meilleure réchauffée le lendemain)."
+  ],
+  "id": "ratatouille",
+  "photo": {
+   "url": "images/ratatouille.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
+   "credit": "Marcus Guimarães · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Quiche aux poireaux et chèvre",
+  "temps": 50,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Four",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Pâte brisée",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Poireaux (rondelles surgelées)",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Bûche de chèvre",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Lait",
+    "q": 25,
+    "u": "ml"
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 180 °C et étale la pâte dans un moule.",
+   "Fais fondre les poireaux dans le beurre 10 min.",
+   "Bats les œufs avec la crème et le lait, sale et poivre.",
+   "Répartis les poireaux sur la pâte, verse l'appareil, ajoute le chèvre en rondelles.",
+   "Enfourne 35 min. Sers avec la salade."
+  ],
+  "id": "quiche-aux-poireaux-et-chevre",
+  "photo": {
+   "url": "images/quiche-aux-poireaux-et-chevre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiche_aux_poireaux,_ch%C3%A8vre_et_chorizo.jpg",
+   "credit": "Benoît Prieur · CC0"
+  }
+ },
+ {
+  "titre": "Soupe à l'oignon gratinée",
+  "temps": 60,
+  "difficulte": "Facile",
+  "tags": [
+   "Soupe",
+   "Français",
+   "Économique",
+   "Végétarien"
+  ],
+  "ingredients": [
+   {
+    "n": "Oignon",
+    "q": 1.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Farine",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.5,
+    "u": "cube"
+   },
+   {
+    "n": "Vin blanc",
+    "q": 25,
+    "u": "ml"
+   },
+   {
+    "n": "Pain de campagne",
+    "q": 2,
+    "u": "tranche"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 30,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Émince finement les oignons et fais-les fondre 20 min dans le beurre jusqu'à ce qu'ils soient bien dorés.",
+   "Saupoudre de farine, remue, puis verse le vin blanc et 1,2 L d'eau avec les cubes.",
+   "Laisse mijoter 20 min.",
+   "Répartis la soupe dans des bols allant au four, pose le pain grillé et l'emmental.",
+   "Passe 5 min sous le gril du four."
+  ],
+  "id": "soupe-a-l-oignon-gratinee",
+  "photo": {
+   "url": "images/soupe-a-l-oignon-gratinee.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon_01.JPG",
+   "credit": "Arnaud 25 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Velouté carottes, cumin et coco",
+  "temps": 35,
+  "difficulte": "Facile",
+  "tags": [
+   "Soupe",
+   "Végétarien",
+   "Healthy",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Carotte",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Lait de coco",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Cumin",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Pain de campagne",
+    "q": 1,
+    "u": "tranche"
+   }
+  ],
+  "etapes": [
+   "Épluche et coupe les carottes en rondelles, émince l'oignon.",
+   "Fais revenir l'oignon avec le cumin dans l'huile 3 min.",
+   "Ajoute les carottes, le cube et de l'eau à hauteur, laisse cuire 25 min.",
+   "Mixe avec le lait de coco, rectifie l'assaisonnement.",
+   "Sers avec le pain grillé."
+  ],
+  "id": "veloute-carottes-cumin-et-coco"
+ },
+ {
+  "titre": "Ramen express au poulet",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Asiatique",
+   "Soupe",
+   "Poulet",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Nouilles ramen",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Blanc de poulet",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Bouillon de volaille",
+    "q": 0.5,
+    "u": "cube"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 1,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Gingembre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Champignons de Paris",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon nouveau",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Jeunes pousses d'épinard",
+    "q": 50,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les œufs 6 min 30, passe-les sous l'eau froide et écale-les.",
+   "Porte 1,6 L d'eau à frémissement avec les cubes, la sauce soja, le gingembre râpé et l'ail.",
+   "Ajoute le poulet en fines lamelles et les champignons émincés, laisse cuire 8 min.",
+   "Ajoute les nouilles et les épinards, cuis 3 min.",
+   "Sers dans des bols avec les œufs coupés en deux et les oignons nouveaux émincés."
+  ],
+  "id": "ramen-express-au-poulet"
+ },
+ {
+  "titre": "Pad thaï aux crevettes",
+  "temps": 30,
+  "difficulte": "Moyen",
+  "tags": [
+   "Asiatique",
+   "Poisson"
+  ],
+  "ingredients": [
+   {
+    "n": "Nouilles de riz",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Crevettes décortiquées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Pousses de soja",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon nouveau",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Cacahuètes",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Citron vert",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 1,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Sauce nuoc-mâm",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Sucre",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Huile",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais tremper les nouilles 10 min dans l'eau bouillante, égoutte.",
+   "Mélange sauce soja, nuoc-mâm, sucre et le jus d'un citron vert.",
+   "Fais sauter les crevettes 2 min dans l'huile au wok, pousse-les sur le côté et brouille les œufs.",
+   "Ajoute les nouilles et la sauce, mélange 3 min sur feu vif.",
+   "Ajoute pousses de soja et oignons nouveaux 1 min.",
+   "Sers avec les cacahuètes concassées et des quartiers de citron vert."
+  ],
+  "id": "pad-thai-aux-crevettes",
+  "photo": {
+   "url": "images/pad-thai-aux-crevettes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "credit": "Takeaway · CC BY-SA 3.0"
+  }
+ },
+ {
+  "titre": "Riz cantonais",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Asiatique",
+   "Rapide",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 1,
+    "u": "tranche"
+   },
+   {
+    "n": "Œufs",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Petits pois surgelés",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon nouveau",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 0.75,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Huile",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz et laisse-le refroidir (idéalement la veille).",
+   "Fais une omelette fine avec les œufs, puis coupe-la en lanières.",
+   "Fais sauter au wok les petits pois et le jambon en dés 3 min dans l'huile.",
+   "Ajoute le riz et la sauce soja, fais sauter 5 min sur feu vif.",
+   "Ajoute l'omelette et les oignons nouveaux émincés."
+  ],
+  "id": "riz-cantonais",
+  "photo": {
+   "url": "images/riz-cantonais.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yangzhou_fried_rice_and_drinks_25-09-2019.jpg",
+   "credit": "LN9267 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Poulet teriyaki et riz",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Asiatique",
+   "Poulet",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Blanc de poulet",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 1.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Miel",
+    "q": 0.75,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Vinaigre de riz",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Gingembre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Ail",
+    "q": 0.25,
+    "u": "gousse"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Brocoli",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Graines de sésame",
+    "q": 0.25,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Huile",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz et le brocoli en fleurettes à la vapeur.",
+   "Mélange sauce soja, miel, vinaigre, gingembre râpé et ail.",
+   "Fais dorer le poulet en morceaux dans l'huile 8 min.",
+   "Verse la sauce et laisse réduire 5 min jusqu'à ce qu'elle nappe le poulet.",
+   "Sers avec le riz et le brocoli, parsème de sésame."
+  ],
+  "id": "poulet-teriyaki-et-riz",
+  "photo": {
+   "url": "images/poulet-teriyaki-et-riz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poulet_teriyaki_restaurant_Seito_2017.jpg",
+   "credit": "Georges Seguin (Okki) · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Bo bun au bœuf",
+  "temps": 35,
+  "difficulte": "Moyen",
+  "tags": [
+   "Asiatique",
+   "Bœuf",
+   "Healthy"
+  ],
+  "ingredients": [
+   {
+    "n": "Vermicelles de riz",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Bœuf à fondue ou rumsteck",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Concombre",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Pousses de soja",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Menthe",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Cacahuètes",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Sauce nuoc-mâm",
+    "q": 1,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Citron vert",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Sucre",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 0.5,
+    "u": "c.à.s"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les vermicelles 4 min, rince-les à l'eau froide.",
+   "Prépare la sauce : nuoc-mâm, jus de citron vert, sucre, 6 c.à.s d'eau et une gousse d'ail hachée.",
+   "Râpe les carottes, coupe le concombre en bâtonnets, émince la salade.",
+   "Fais sauter le bœuf en fines lamelles 3 min avec l'ail restant et la sauce soja.",
+   "Monte les bols : salade, vermicelles, crudités, pousses de soja, bœuf, menthe et cacahuètes. Arrose de sauce."
+  ],
+  "id": "bo-bun-au-boeuf",
+  "photo": {
+   "url": "images/bo-bun-au-boeuf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_minh28397.jpg",
+   "credit": "Minh28397 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Curry vert de crevettes",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Asiatique",
+   "Poisson",
+   "Épicé",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Crevettes décortiquées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Lait de coco",
+    "q": 100,
+    "u": "ml"
+   },
+   {
+    "n": "Pâte de curry vert",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Haricots verts",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron vert",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Coriandre fraîche",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Huile",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz.",
+   "Fais revenir la pâte de curry dans l'huile 1 min.",
+   "Verse le lait de coco, ajoute haricots verts coupés en deux et poivron en lanières, laisse cuire 8 min.",
+   "Ajoute les crevettes 3 min.",
+   "Arrose de jus de citron vert, parsème de coriandre et sers avec le riz."
+  ],
+  "id": "curry-vert-de-crevettes",
+  "photo": {
+   "url": "images/curry-vert-de-crevettes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+   "credit": "Takeaway · CC BY-SA 3.0"
+  }
+ },
+ {
+  "titre": "Nouilles sautées aux légumes et tofu",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Asiatique",
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Nouilles chinoises",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Tofu ferme",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Champignons de Paris",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon nouveau",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 1.25,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Miel",
+    "q": 0.25,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Gingembre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Huile",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire les nouilles selon le paquet, égoutte.",
+   "Coupe le tofu en dés et fais-le dorer 8 min à la poêle dans l'huile, réserve.",
+   "Fais sauter au wok carottes en julienne, poivron et champignons 5 min avec le gingembre râpé.",
+   "Ajoute nouilles, tofu, sauce soja et miel, mélange 2 min.",
+   "Parsème d'oignons nouveaux."
+  ],
+  "id": "nouilles-sautees-aux-legumes-et-tofu",
+  "photo": {
+   "url": "images/nouilles-sautees-aux-legumes-et-tofu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beef_Stir_Fried_Noodles_and_Tofu_Chilli_Don_-_Pompoko_2023-07-10.jpg",
+   "credit": "Andy Li · CC0"
+  }
+ },
+ {
+  "titre": "Butter chicken",
+  "temps": 45,
+  "difficulte": "Moyen",
+  "tags": [
+   "Poulet",
+   "Épicé"
+  ],
+  "ingredients": [
+   {
+    "n": "Blanc de poulet",
+    "q": 175,
+    "u": "g"
+   },
+   {
+    "n": "Yaourt grec",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 37.5,
+    "u": "ml"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.75,
+    "u": "gousse"
+   },
+   {
+    "n": "Gingembre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Garam masala",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Curcuma",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Naans",
+    "q": 1,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Fais mariner le poulet en morceaux avec le yaourt, la moitié des épices et du sel 20 min (ou la veille).",
+   "Fais dorer le poulet égoutté à la poêle, réserve.",
+   "Fais fondre oignon, ail et gingembre dans le beurre, ajoute le reste des épices 1 min.",
+   "Ajoute les tomates, laisse cuire 10 min puis mixe.",
+   "Remets le poulet, ajoute la crème et laisse mijoter 10 min.",
+   "Sers avec le riz et les naans chauffés."
+  ],
+  "id": "butter-chicken",
+  "photo": {
+   "url": "images/butter-chicken.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg",
+   "credit": "stu_spivack · CC BY-SA 2.0"
+  }
+ },
+ {
+  "titre": "Couscous poulet et merguez",
+  "temps": 75,
+  "difficulte": "Moyen",
+  "tags": [
+   "Oriental",
+   "Poulet",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Cuisses de poulet",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Merguez",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Semoule",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Courgette",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Navets",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Pois chiches en conserve",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Épices à couscous",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Dans un grand faitout, fais dorer le poulet dans l'huile avec l'oignon émincé.",
+   "Ajoute les épices, les tomates, 1,5 L d'eau, carottes et navets en gros morceaux. Laisse cuire 40 min.",
+   "Ajoute les courgettes et les pois chiches égouttés, cuis 15 min.",
+   "Fais griller les merguez à la poêle.",
+   "Verse la semoule dans un saladier avec autant d'eau bouillante salée et le beurre, couvre 5 min puis égrène.",
+   "Sers la semoule avec les légumes, le bouillon, le poulet et les merguez."
+  ],
+  "id": "couscous-poulet-et-merguez"
+ },
+ {
+  "titre": "Tajine de poulet aux citrons et olives",
+  "temps": 70,
+  "difficulte": "Moyen",
+  "tags": [
+   "Oriental",
+   "Poulet"
+  ],
+  "ingredients": [
+   {
+    "n": "Hauts de cuisse de poulet",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Olives vertes",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Ail",
+    "q": 0.75,
+    "u": "gousse"
+   },
+   {
+    "n": "Gingembre en poudre",
+    "q": 0.25,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Curcuma",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Coriandre fraîche",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Semoule",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais dorer le poulet dans l'huile dans une cocotte avec les oignons émincés.",
+   "Ajoute ail, épices, 30 cl d'eau, un citron en quartiers et le jus de l'autre.",
+   "Couvre et laisse mijoter 40 min.",
+   "Ajoute les olives et laisse réduire 10 min sans couvercle.",
+   "Prépare la semoule (autant d'eau bouillante salée, 5 min à couvert).",
+   "Parsème de coriandre et sers avec la semoule."
+  ],
+  "id": "tajine-de-poulet-aux-citrons-et-olives",
+  "photo": {
+   "url": "images/tajine-de-poulet-aux-citrons-et-olives.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tajine_de_poulet_au_citron_confit_(mars_2022).JPG",
+   "credit": "Benoît Prieur · CC0"
+  }
+ },
+ {
+  "titre": "Falafels, houmous et taboulé",
+  "temps": 40,
+  "difficulte": "Moyen",
+  "tags": [
+   "Oriental",
+   "Végétarien"
+  ],
+  "ingredients": [
+   {
+    "n": "Pois chiches en conserve",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Persil plat",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Coriandre fraîche",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Cumin",
+    "q": 0.5,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Farine",
+    "q": 0.75,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Houmous",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Boulgour",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Tomate",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Concombre",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Pains pita",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 1.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Mixe pois chiches égouttés, oignon, ail, la moitié des herbes, cumin et farine. Sale.",
+   "Forme des petites boulettes aplaties et fais-les dorer 3 min par face dans l'huile.",
+   "Fais gonfler le boulgour 10 min dans l'eau bouillante, égoutte.",
+   "Mélange le boulgour avec tomates et concombre en dés, le reste des herbes, jus de citron et huile.",
+   "Sers les falafels dans les pitas avec le houmous et le taboulé."
+  ],
+  "id": "falafels-houmous-et-taboule",
+  "photo": {
+   "url": "images/falafels-houmous-et-taboule.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Falafel_1.JPG",
+   "credit": "Miansari66 · CC0"
+  }
+ },
+ {
+  "titre": "Boulettes d'agneau, semoule et sauce yaourt",
+  "temps": 40,
+  "difficulte": "Facile",
+  "tags": [
+   "Oriental"
+  ],
+  "ingredients": [
+   {
+    "n": "Agneau haché",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Menthe",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Cumin",
+    "q": 0.5,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Semoule",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Yaourt grec",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Concombre",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.25,
+    "u": "gousse"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Mélange l'agneau avec l'oignon râpé, la moitié de la menthe ciselée, le cumin, sel et poivre. Forme des boulettes.",
+   "Fais-les dorer 10 min à la poêle dans l'huile.",
+   "Prépare la sauce : yaourt, concombre râpé, ail, jus de citron et reste de menthe.",
+   "Prépare la semoule (autant d'eau bouillante salée, 5 min à couvert).",
+   "Sers les boulettes sur la semoule avec la sauce."
+  ],
+  "id": "boulettes-d-agneau-semoule-et-sauce-yaourt"
+ },
+ {
+  "titre": "Fajitas de bœuf",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Mexicain",
+   "Bœuf",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Bœuf à fondue ou rumsteck",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron vert",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon rouge",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Tortillas de blé",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Épices fajitas",
+    "q": 0.5,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Cheddar râpé",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Avocat",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron vert",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Coupe le bœuf en lanières et les poivrons et oignons en fines lamelles.",
+   "Fais sauter les légumes 6 min dans l'huile sur feu vif, réserve.",
+   "Saisis le bœuf 3 min avec les épices, remets les légumes.",
+   "Écrase l'avocat avec le jus de citron vert et du sel.",
+   "Chauffe les tortillas et garnis : bœuf-légumes, crème, cheddar, avocat."
+  ],
+  "id": "fajitas-de-boeuf",
+  "photo": {
+   "url": "images/fajitas-de-boeuf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg",
+   "credit": "Missvain · CC BY 4.0"
+  }
+ },
+ {
+  "titre": "Burritos haricots rouges et riz",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Mexicain",
+   "Végétarien",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Tortillas de blé",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Haricots rouges en conserve",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Maïs en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Épices chili",
+    "q": 0.5,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Cheddar râpé",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Huile",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz.",
+   "Fais revenir l'oignon dans l'huile, ajoute épices, tomates, haricots et maïs égouttés. Laisse réduire 10 min.",
+   "Mélange avec le riz.",
+   "Garnis les tortillas avec le mélange, le cheddar et la crème, roule-les.",
+   "Fais-les dorer 2 min par face à la poêle."
+  ],
+  "id": "burritos-haricots-rouges-et-riz",
+  "photo": {
+   "url": "images/burritos-haricots-rouges-et-riz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burrito_al_pastor_-_Bacalar_QR.jpg",
+   "credit": "Bernard DUPONT · CC BY-SA 2.0"
+  }
+ },
+ {
+  "titre": "Quesadillas poulet-fromage",
+  "temps": 20,
+  "difficulte": "Facile",
+  "tags": [
+   "Mexicain",
+   "Poulet",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Tortillas de blé",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Blanc de poulet",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Cheddar râpé",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Maïs en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Épices fajitas",
+    "q": 0.5,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais revenir le poulet en petits dés avec le poivron et les épices 8 min.",
+   "Ajoute le maïs égoutté.",
+   "Sur une tortilla, étale garniture et cheddar, recouvre d'une autre tortilla.",
+   "Fais dorer 2 min par face dans une poêle sans matière grasse.",
+   "Coupe en parts et sers avec la crème et la salade."
+  ],
+  "id": "quesadillas-poulet-fromage",
+  "photo": {
+   "url": "images/quesadillas-poulet-fromage.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:At_Long_Island_2023_267.jpg",
+   "credit": "Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Enchiladas au poulet",
+  "temps": 50,
+  "difficulte": "Moyen",
+  "tags": [
+   "Mexicain",
+   "Poulet",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Tortillas de blé",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Blanc de poulet",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Haricots rouges en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Épices chili",
+    "q": 0.5,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Cheddar râpé",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Huile",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le poulet en dés avec l'oignon et la moitié des épices, ajoute les haricots égouttés.",
+   "Fais réduire les tomates 10 min avec le reste des épices, sale.",
+   "Préchauffe le four à 200 °C.",
+   "Garnis et roule les tortillas, place-les dans un plat.",
+   "Nappe de sauce tomate, couvre de cheddar et enfourne 20 min.",
+   "Sers avec la crème."
+  ],
+  "id": "enchiladas-au-poulet",
+  "photo": {
+   "url": "images/enchiladas-au-poulet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_de_la_Enchilada_59.jpg",
+   "credit": "Lameirasb · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Poke bowl saumon-avocat",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Poisson",
+   "Healthy",
+   "Asiatique"
+  ],
+  "ingredients": [
+   {
+    "n": "Riz à sushi",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Pavé de saumon",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Avocat",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Concombre",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Edamame surgelés",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 1,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Vinaigre de riz",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Graines de sésame",
+    "q": 0.25,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Sucre",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz, puis assaisonne-le avec le vinaigre et le sucre. Laisse tiédir.",
+   "Fais cuire les edamame 4 min dans l'eau bouillante.",
+   "Coupe le saumon en dés (ou fais-le cuire 8 min à la poêle si tu préfères), arrose de 2 c.à.s de sauce soja.",
+   "Coupe avocat et concombre, râpe les carottes.",
+   "Monte les bols et arrose du reste de sauce soja, parsème de sésame."
+  ],
+  "id": "poke-bowl-saumon-avocat",
+  "photo": {
+   "url": "images/poke-bowl-saumon-avocat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9_bowl_au_saumon_(cuit)_en_avril_2023_%C3%A0_Cannes.jpg",
+   "credit": "Benoît Prieur · CC0"
+  }
+ },
+ {
+  "titre": "Poisson pané, frites au four",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Poisson",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Filet de cabillaud",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Pommes de terre",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Chapelure",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Farine",
+    "q": 0.75,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile",
+    "q": 1,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 220 °C. Coupe les pommes de terre en frites, mélange-les avec 2 c.à.s d'huile et du sel.",
+   "Enfourne les frites 35 min en les retournant à mi-cuisson.",
+   "Passe les morceaux de poisson dans la farine, l'œuf battu puis la chapelure.",
+   "Fais-les dorer 3 min par face dans le reste d'huile.",
+   "Sers avec les frites, le citron et la salade."
+  ],
+  "id": "poisson-pane-frites-au-four",
+  "photo": {
+   "url": "images/poisson-pane-frites-au-four.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_plate_with_peas.jpg",
+   "credit": "Grendelkhan · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Papillotes de cabillaud, légumes et citron",
+  "temps": 35,
+  "difficulte": "Facile",
+  "tags": [
+   "Poisson",
+   "Healthy",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Filet de cabillaud",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Courgette",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates cerises",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Herbes de Provence",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C et fais cuire le riz.",
+   "Coupe les courgettes en fines rondelles et les tomates en deux.",
+   "Sur 4 feuilles de papier cuisson, dépose légumes, poisson, rondelles de citron, herbes, huile, sel et poivre.",
+   "Ferme les papillotes et enfourne 20 min.",
+   "Sers avec le riz."
+  ],
+  "id": "papillotes-de-cabillaud-legumes-et-citron",
+  "photo": {
+   "url": "images/papillotes-de-cabillaud-legumes-et-citron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orata_al_Cartoccio.jpg",
+   "credit": "Blue Lotus. from Tokio · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Gratin de poisson et épinards",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Poisson",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Filet de cabillaud",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Épinards surgelés",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Ail",
+    "q": 0.25,
+    "u": "gousse"
+   },
+   {
+    "n": "Pommes de terre",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les pommes de terre en morceaux 20 min à l'eau.",
+   "Fais décongeler les épinards à la poêle avec l'ail et le beurre, sale.",
+   "Préchauffe le four à 200 °C.",
+   "Dans un plat, mets les épinards, le poisson en morceaux, la crème et l'emmental.",
+   "Enfourne 20 min et sers avec les pommes de terre."
+  ],
+  "id": "gratin-de-poisson-et-epinards",
+  "photo": {
+   "url": "images/gratin-de-poisson-et-epinards.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:316_Gratin_au_poireau%2Bpoisson,_Restaurant_Paradis,_Liku,_Wallis_(37083056695).jpg",
+   "credit": "Brigitte &amp; Heinz · CC BY-SA 2.0"
+  }
+ },
+ {
+  "titre": "Moules marinières et frites",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Poisson",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Moules",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Échalotes",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Vin blanc",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Beurre",
+    "q": 7.5,
+    "u": "g"
+   },
+   {
+    "n": "Persil plat",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Frites surgelées",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 25,
+    "u": "ml"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les frites au four selon le paquet.",
+   "Rince les moules et jette celles qui restent ouvertes quand on les tapote.",
+   "Fais fondre les échalotes émincées dans le beurre dans un grand faitout.",
+   "Ajoute vin blanc et moules, couvre et cuis 6-8 min sur feu vif en secouant.",
+   "Ajoute crème et persil, sers aussitôt avec les frites."
+  ],
+  "id": "moules-marinieres-et-frites",
+  "photo": {
+   "url": "images/moules-marinieres-et-frites.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moules-frites_at_Chez_Leon_in_Brussels.jpg",
+   "credit": "Edward · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Filet mignon à la moutarde",
+  "temps": 40,
+  "difficulte": "Facile",
+  "tags": [
+   "Porc",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Filet mignon de porc",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Moutarde à l'ancienne",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Échalotes",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Vin blanc",
+    "q": 25,
+    "u": "ml"
+   },
+   {
+    "n": "Pommes de terre grenaille",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C. Mets les pommes de terre coupées en deux sur une plaque avec 1 c.à.s d'huile et du sel, enfourne 35 min.",
+   "Fais dorer les filets mignons sur toutes les faces dans l'huile, 8 min.",
+   "Ajoute l'échalote émincée, puis le vin blanc, couvre et laisse cuire 15 min à feu doux.",
+   "Sors la viande, ajoute crème et moutarde dans la poêle et laisse épaissir 3 min.",
+   "Coupe la viande en médaillons et nappe de sauce. Sers avec les pommes de terre."
+  ],
+  "id": "filet-mignon-a-la-moutarde"
+ },
+ {
+  "titre": "Porc au caramel",
+  "temps": 45,
+  "difficulte": "Moyen",
+  "tags": [
+   "Porc",
+   "Asiatique"
+  ],
+  "ingredients": [
+   {
+    "n": "Échine de porc",
+    "q": 175,
+    "u": "g"
+   },
+   {
+    "n": "Sucre",
+    "q": 20,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Sauce nuoc-mâm",
+    "q": 0.75,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Sauce soja",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Échalotes",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.75,
+    "u": "gousse"
+   },
+   {
+    "n": "Oignon nouveau",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Coupe le porc en cubes de 2 cm.",
+   "Fais un caramel brun avec le sucre et 2 c.à.s d'eau dans une cocotte, puis verse 20 cl d'eau chaude (attention aux projections).",
+   "Ajoute le porc, échalotes et ail émincés, nuoc-mâm et sauce soja.",
+   "Laisse mijoter 30 min à découvert jusqu'à ce que la sauce soit sirupeuse.",
+   "Fais cuire le riz et sers, parsemé d'oignons nouveaux."
+  ],
+  "id": "porc-au-caramel",
+  "photo": {
+   "url": "images/porc-au-caramel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Th%E1%BB%8Bt_kho_T%C3%A0u.jpg",
+   "credit": "Viethavvh · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Saucisses aux lentilles",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Porc",
+   "Économique",
+   "Français",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Saucisses de Toulouse",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Lentilles vertes",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Lardons",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Herbes de Provence",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Moutarde",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais revenir l'oignon, les carottes en dés et les lardons dans une cocotte.",
+   "Ajoute les lentilles rincées, le cube, les herbes et 1 L d'eau. Laisse cuire 25 min.",
+   "Pendant ce temps, fais dorer les saucisses à la poêle 15 min.",
+   "Ajoute les saucisses aux lentilles pour les 10 dernières minutes.",
+   "Sers avec la moutarde."
+  ],
+  "id": "saucisses-aux-lentilles",
+  "photo": {
+   "url": "images/saucisses-aux-lentilles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saucisses_lentilles_2.JPG",
+   "credit": "Marianne Casamance · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Gratin de pâtes jambon-fromage",
+  "temps": 35,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Four",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Coquillettes",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 1.5,
+    "u": "tranche"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Lait",
+    "q": 50,
+    "u": "ml"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les coquillettes 2 min de moins que le temps indiqué.",
+   "Préchauffe le four à 200 °C.",
+   "Mélange les pâtes avec le jambon en lanières, la crème, le lait et la moitié de l'emmental.",
+   "Verse dans un plat, couvre du reste d'emmental.",
+   "Enfourne 20 min jusqu'à ce que ce soit gratiné."
+  ],
+  "id": "gratin-de-pates-jambon-fromage",
+  "photo": {
+   "url": "images/gratin-de-pates-jambon-fromage.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Baked_Pasta_with_Double_Cheese_and_Ham.jpg",
+   "credit": "Peachyeung316 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Coquillettes jambon, beurre, emmental",
+  "temps": 15,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Rapide",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Coquillettes",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 1.5,
+    "u": "tranche"
+   },
+   {
+    "n": "Beurre",
+    "q": 12.5,
+    "u": "g"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 30,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les coquillettes dans l'eau salée.",
+   "Coupe le jambon en lanières.",
+   "Égoutte les pâtes, ajoute aussitôt le beurre, le jambon et l'emmental.",
+   "Poivre et sers bien chaud."
+  ],
+  "id": "coquillettes-jambon-beurre-emmental"
+ },
+ {
+  "titre": "One pot pasta tomate-mozza",
+  "temps": 20,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Végétarien",
+   "Rapide",
+   "Italien"
+  ],
+  "ingredients": [
+   {
+    "n": "Spaghetti",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Tomates cerises",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Basilic frais",
+    "q": 0.25,
+    "u": "bouquet"
+   },
+   {
+    "n": "Mozzarella",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Parmesan râpé",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Mets dans une grande sauteuse les spaghetti, les tomates coupées en deux, l'oignon et l'ail émincés, l'huile, du sel et 1 L d'eau.",
+   "Porte à ébullition et laisse cuire 10-12 min en remuant souvent, jusqu'à ce que l'eau soit presque absorbée.",
+   "Ajoute la mozzarella en morceaux et le parmesan.",
+   "Parsème de basilic et sers."
+  ],
+  "id": "one-pot-pasta-tomate-mozza",
+  "photo": {
+   "url": "images/one-pot-pasta-tomate-mozza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:One_Pot_Pasta_(23029326055).jpg",
+   "credit": "Mike Kniec from Manchester, UK · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Pâtes au saumon fumé et citron",
+  "temps": 20,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Poisson",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Tagliatelles",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Saumon fumé",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Aneth",
+    "q": 0.25,
+    "u": "bouquet"
+   }
+  ],
+  "etapes": [
+   "Fais cuire les tagliatelles.",
+   "Fais chauffer la crème avec le zeste et la moitié du jus du citron.",
+   "Ajoute le saumon en lanières hors du feu.",
+   "Mélange avec les pâtes égouttées et parsème d'aneth."
+  ],
+  "id": "pates-au-saumon-fume-et-citron",
+  "photo": {
+   "url": "images/pates-au-saumon-fume-et-citron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Terrine_de_saumon_p1040323.jpg",
+   "credit": "David Monniaux · CC BY-SA 3.0"
+  }
+ },
+ {
+  "titre": "Mac and cheese",
+  "temps": 40,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Four",
+   "Végétarien"
+  ],
+  "ingredients": [
+   {
+    "n": "Macaronis",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Farine",
+    "q": 0.75,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Lait",
+    "q": 150,
+    "u": "ml"
+   },
+   {
+    "n": "Cheddar râpé",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Chapelure",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Moutarde",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire les macaronis 2 min de moins que le temps indiqué.",
+   "Fais fondre le beurre, ajoute la farine, puis le lait en fouettant jusqu'à épaississement.",
+   "Hors du feu, ajoute le cheddar et la moutarde, sale et poivre.",
+   "Mélange avec les pâtes, verse dans un plat, couvre de chapelure.",
+   "Enfourne 20 min à 200 °C."
+  ],
+  "id": "mac-and-cheese",
+  "photo": {
+   "url": "images/mac-and-cheese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg",
+   "credit": "Andy Li · CC0"
+  }
+ },
+ {
+  "titre": "Pâtes au chorizo et poivrons",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Porc",
+   "Épicé",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Penne",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Chorizo",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Crème liquide",
+    "q": 37.5,
+    "u": "ml"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire les penne.",
+   "Fais revenir l'oignon et les poivrons en lanières dans l'huile 8 min.",
+   "Ajoute le chorizo en rondelles 2 min, puis les tomates, laisse réduire 10 min.",
+   "Ajoute la crème, mélange avec les pâtes."
+  ],
+  "id": "pates-au-chorizo-et-poivrons",
+  "photo": {
+   "url": "images/pates-au-chorizo-et-poivrons.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chorizo_Pasta_Bake_(25966929).jpeg",
+   "credit": "Sunsetbeach · CC BY 3.0"
+  }
+ },
+ {
+  "titre": "Orzo crémeux aux petits pois et citron",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Pâtes",
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Orzo",
+    "q": 87.5,
+    "u": "g"
+   },
+   {
+    "n": "Petits pois surgelés",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Parmesan râpé",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais revenir l'oignon émincé dans l'huile.",
+   "Ajoute l'orzo, puis 90 cl d'eau chaude avec le cube, laisse cuire 10 min en remuant.",
+   "Ajoute les petits pois, cuis encore 3 min.",
+   "Hors du feu, ajoute beurre, parmesan, zeste et jus du citron."
+  ],
+  "id": "orzo-cremeux-aux-petits-pois-et-citron"
+ },
+ {
+  "titre": "Salade César",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Salade",
+   "Poulet",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Salade romaine",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Blanc de poulet",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Pain de mie",
+    "q": 1,
+    "u": "tranche"
+   },
+   {
+    "n": "Parmesan",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Yaourt grec",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.25,
+    "u": "gousse"
+   },
+   {
+    "n": "Moutarde",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le poulet à la poêle 10 min dans 1 c.à.s d'huile, coupe-le en tranches.",
+   "Fais dorer le pain de mie en dés dans le reste d'huile.",
+   "Sauce : yaourt, jus de citron, ail râpé, moutarde, la moitié du parmesan râpé, sel et poivre.",
+   "Mélange la salade coupée avec la sauce, ajoute poulet, croûtons et copeaux de parmesan."
+  ],
+  "id": "salade-cesar"
+ },
+ {
+  "titre": "Salade niçoise",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Salade",
+   "Poisson",
+   "Healthy"
+  ],
+  "ingredients": [
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Œufs",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Thon en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Pommes de terre",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Haricots verts",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Tomate",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Olives noires",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Vinaigre",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.75,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire les pommes de terre en dés 15 min et les haricots verts 8 min à l'eau salée.",
+   "Fais cuire les œufs 9 min, écale-les.",
+   "Prépare la vinaigrette avec huile, vinaigre, sel et poivre.",
+   "Monte la salade : salade, pommes de terre, haricots, tomates en quartiers, thon, œufs, olives. Arrose de vinaigrette."
+  ],
+  "id": "salade-nicoise",
+  "photo": {
+   "url": "images/salade-nicoise.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_(7545098258).jpg",
+   "credit": "cyclonebill from Copenhagen, Denmark · CC BY-SA 2.0"
+  }
+ },
+ {
+  "titre": "Salade grecque et pita",
+  "temps": 15,
+  "difficulte": "Facile",
+  "tags": [
+   "Salade",
+   "Végétarien",
+   "Rapide",
+   "Healthy"
+  ],
+  "ingredients": [
+   {
+    "n": "Tomate",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Concombre",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Feta",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Olives noires",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Origan",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Pains pita",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 1,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Vinaigre",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Coupe tomates et concombre en gros dés, l'oignon en fines lamelles.",
+   "Ajoute les olives et la feta en dés.",
+   "Arrose d'huile et de vinaigre, parsème d'origan.",
+   "Sers avec les pitas chauffées."
+  ],
+  "id": "salade-grecque-et-pita",
+  "photo": {
+   "url": "images/salade-grecque-et-pita.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greek_salad_and_Tzatziki.jpg",
+   "credit": "Paasikivi · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Salade de lentilles, feta et légumes rôtis",
+  "temps": 40,
+  "difficulte": "Facile",
+  "tags": [
+   "Salade",
+   "Végétarien",
+   "Healthy",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Lentilles vertes",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Patate douce",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Feta",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Jeunes pousses d'épinard",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Cumin",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Moutarde",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Vinaigre",
+    "q": 0.5,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 1,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C. Mets la patate douce en dés et l'oignon en quartiers sur une plaque avec 1 c.à.s d'huile et le cumin, enfourne 25 min.",
+   "Fais cuire les lentilles 20 min à l'eau, égoutte.",
+   "Vinaigrette : moutarde, vinaigre, reste d'huile, sel et poivre.",
+   "Mélange lentilles, légumes rôtis, épinards et vinaigrette, émiette la feta dessus."
+  ],
+  "id": "salade-de-lentilles-feta-et-legumes-rotis",
+  "photo": {
+   "url": "images/salade-de-lentilles-feta-et-legumes-rotis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salade_de_lentilles,_potimarron_r%C3%B4ti_et_Feta.jpg",
+   "credit": "Benoît Prieur · CC0"
+  }
+ },
+ {
+  "titre": "Pancakes du dimanche",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Brunch",
+   "Végétarien"
+  ],
+  "ingredients": [
+   {
+    "n": "Farine",
+    "q": 62.5,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Œufs",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Lait",
+    "q": 75,
+    "u": "ml"
+   },
+   {
+    "n": "Sucre",
+    "q": 7.5,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Levure chimique",
+    "q": 0.25,
+    "u": "sachet"
+   },
+   {
+    "n": "Beurre",
+    "q": 7.5,
+    "u": "g"
+   },
+   {
+    "n": "Sirop d'érable",
+    "q": 37.5,
+    "u": "ml"
+   },
+   {
+    "n": "Fruits rouges surgelés",
+    "q": 62.5,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Mélange farine, sucre, levure et une pincée de sel.",
+   "Ajoute les œufs, puis le lait petit à petit, puis le beurre fondu. Laisse reposer 10 min.",
+   "Fais cuire des petites louches de pâte dans une poêle chaude légèrement beurrée, 1-2 min par face.",
+   "Sers avec le sirop d'érable et les fruits rouges."
+  ],
+  "id": "pancakes-du-dimanche",
+  "photo": {
+   "url": "images/pancakes-du-dimanche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+   "credit": "Mae Mu · CC0"
+  }
+ },
+ {
+  "titre": "Avocado toast et œufs brouillés",
+  "temps": 15,
+  "difficulte": "Facile",
+  "tags": [
+   "Brunch",
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Pain de campagne",
+    "q": 2,
+    "u": "tranche"
+   },
+   {
+    "n": "Avocat",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Œufs",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Piment d'Espelette",
+    "q": 0.25,
+    "u": "pincée",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais griller le pain.",
+   "Écrase les avocats avec le jus de citron, sel et poivre.",
+   "Bats les œufs, fais-les cuire doucement dans le beurre en remuant jusqu'à ce qu'ils soient crémeux.",
+   "Tartine l'avocat, ajoute les œufs et une pincée de piment."
+  ],
+  "id": "avocado-toast-et-oeufs-brouilles",
+  "photo": {
+   "url": "images/avocado-toast-et-oeufs-brouilles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Avocado_%26_Scrambled_Egg_Toast_Duo.jpg",
+   "credit": "Sannidhishetty · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Croque-madame et salade",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Brunch",
+   "Four",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Pain de mie",
+    "q": 2,
+    "u": "tranche"
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 1,
+    "u": "tranche"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Beurre",
+    "q": 5,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C.",
+   "Beurre les tranches de pain, garnis de jambon, crème et emmental, referme.",
+   "Couvre d'emmental et enfourne 12 min.",
+   "Fais cuire les œufs au plat et pose-en un sur chaque croque.",
+   "Sers avec la salade."
+  ],
+  "id": "croque-madame-et-salade",
+  "photo": {
+   "url": "images/croque-madame-et-salade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Croque_Monsieur_and_Croque_Madame_-_Milfey_Patisserie_2026-01-03.jpg",
+   "credit": "Andy Li · CC0"
+  }
+ },
+ {
+  "titre": "Soupe de légumes maison",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Soupe",
+   "Végétarien",
+   "Économique",
+   "Healthy"
+  ],
+  "ingredients": [
+   {
+    "n": "Carotte",
+    "q": 0.75,
+    "u": "pièce"
+   },
+   {
+    "n": "Poireaux",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Pommes de terre",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Courgette",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.5,
+    "u": "cube"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 12.5,
+    "u": "g"
+   },
+   {
+    "n": "Pain de campagne",
+    "q": 1,
+    "u": "tranche"
+   }
+  ],
+  "etapes": [
+   "Épluche et coupe tous les légumes en morceaux.",
+   "Mets-les dans une grande casserole avec les cubes et 1,5 L d'eau.",
+   "Laisse cuire 30 min.",
+   "Mixe avec la crème, rectifie l'assaisonnement et sers avec le pain."
+  ],
+  "id": "soupe-de-legumes-maison",
+  "photo": {
+   "url": "images/soupe-de-legumes-maison.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Vegetable_Soup_from_Argentina.jpg",
+   "credit": "Horacio Cambeiro · CC BY-SA 3.0"
+  }
+ },
+ {
+  "titre": "Soupe de lentilles corail et tomate",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Soupe",
+   "Végétarien",
+   "Économique",
+   "Épicé"
+  ],
+  "ingredients": [
+   {
+    "n": "Lentilles corail",
+    "q": 62.5,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Carotte",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Bouillon de légumes",
+    "q": 0.25,
+    "u": "cube"
+   },
+   {
+    "n": "Cumin",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Curcuma",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Citron",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais revenir l'oignon et les carottes en dés dans l'huile avec les épices 5 min.",
+   "Ajoute les lentilles rincées, les tomates, le cube et 1 L d'eau.",
+   "Laisse cuire 20 min, puis mixe.",
+   "Arrose d'un filet de jus de citron au moment de servir."
+  ],
+  "id": "soupe-de-lentilles-corail-et-tomate",
+  "photo": {
+   "url": "images/soupe-de-lentilles-corail-et-tomate.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg",
+   "credit": "Whoisjohngalt · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Chili sin carne",
+  "temps": 40,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Mexicain",
+   "Épicé",
+   "Batch cooking"
+  ],
+  "ingredients": [
+   {
+    "n": "Haricots rouges en conserve",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Lentilles corail",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Maïs en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Poivron rouge",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Épices chili",
+    "q": 0.5,
+    "u": "c.à.c"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais revenir oignon et poivron en dés dans l'huile 5 min avec les épices.",
+   "Ajoute tomates, lentilles et 40 cl d'eau, laisse cuire 15 min.",
+   "Ajoute haricots et maïs égouttés, cuis encore 10 min.",
+   "Fais cuire le riz et sers avec une cuillère de crème."
+  ],
+  "id": "chili-sin-carne",
+  "photo": {
+   "url": "images/chili-sin-carne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg",
+   "credit": "Carstor · CC BY-SA 2.5"
+  }
+ },
+ {
+  "titre": "Gratin de chou-fleur",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Four",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Chou-fleur",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Farine",
+    "q": 0.75,
+    "u": "c.à.s",
+    "placard": true
+   },
+   {
+    "n": "Lait",
+    "q": 125,
+    "u": "ml"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 30,
+    "u": "g"
+   },
+   {
+    "n": "Noix de muscade",
+    "q": 0.25,
+    "u": "pincée",
+    "placard": true
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 1,
+    "u": "tranche"
+   }
+  ],
+  "etapes": [
+   "Fais cuire le chou-fleur en fleurettes 10 min à l'eau salée, égoutte bien.",
+   "Béchamel : fais fondre le beurre, ajoute la farine puis le lait en fouettant jusqu'à épaississement. Sale, poivre, muscade.",
+   "Préchauffe le four à 200 °C.",
+   "Mets le chou-fleur dans un plat (avec le jambon en lanières pour ceux qui en veulent), nappe de béchamel, couvre d'emmental.",
+   "Enfourne 20 min."
+  ],
+  "id": "gratin-de-chou-fleur",
+  "photo": {
+   "url": "images/gratin-de-chou-fleur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cauliflower_Au_Gratin_(4527747147).jpg",
+   "credit": "Vegan Feast Catering · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Curry de pois chiches et épinards",
+  "temps": 25,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Épicé",
+   "Rapide",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Pois chiches en conserve",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Lait de coco",
+    "q": 100,
+    "u": "ml"
+   },
+   {
+    "n": "Tomates concassées",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Jeunes pousses d'épinard",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Oignon",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Ail",
+    "q": 0.5,
+    "u": "gousse"
+   },
+   {
+    "n": "Pâte de curry",
+    "q": 0.5,
+    "u": "c.à.s"
+   },
+   {
+    "n": "Riz basmati",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais cuire le riz.",
+   "Fais revenir oignon et ail dans l'huile, ajoute la pâte de curry 1 min.",
+   "Ajoute tomates, lait de coco et pois chiches égouttés, laisse mijoter 12 min.",
+   "Ajoute les épinards et laisse-les tomber 2 min. Sers avec le riz."
+  ],
+  "id": "curry-de-pois-chiches-et-epinards",
+  "photo": {
+   "url": "images/curry-de-pois-chiches-et-epinards.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg",
+   "credit": "Kari Sullivan from Austin, TX · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Galettes complètes",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Français",
+   "Rapide"
+  ],
+  "ingredients": [
+   {
+    "n": "Galettes de sarrasin",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Jambon blanc",
+    "q": 2,
+    "u": "tranche"
+   },
+   {
+    "n": "Œufs",
+    "q": 2,
+    "u": "pièce"
+   },
+   {
+    "n": "Emmental râpé",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   },
+   {
+    "n": "Salade verte",
+    "q": 0.25,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Fais chauffer une grande poêle avec un peu de beurre.",
+   "Pose une galette, parsème d'emmental, ajoute une tranche de jambon et casse un œuf au centre.",
+   "Laisse cuire 3-4 min jusqu'à ce que le blanc soit pris.",
+   "Replie les bords en carré et sers avec la salade."
+  ],
+  "id": "galettes-completes",
+  "photo": {
+   "url": "images/galettes-completes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
+   "credit": "Arnaud 25 · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Patates douces rôties, haricots noirs et feta",
+  "temps": 50,
+  "difficulte": "Facile",
+  "tags": [
+   "Végétarien",
+   "Four",
+   "Healthy",
+   "Mexicain"
+  ],
+  "ingredients": [
+   {
+    "n": "Patate douce",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Haricots noirs en conserve",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Maïs en conserve",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Feta",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Yaourt grec",
+    "q": 37.5,
+    "u": "g"
+   },
+   {
+    "n": "Citron vert",
+    "q": 0.25,
+    "u": "pièce"
+   },
+   {
+    "n": "Paprika fumé",
+    "q": 0.25,
+    "u": "c.à.c",
+    "placard": true
+   },
+   {
+    "n": "Huile d'olive",
+    "q": 0.25,
+    "u": "c.à.s",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C. Pique les patates douces et enfourne-les 45 min.",
+   "Fais chauffer les haricots et le maïs égouttés avec l'huile et le paprika 5 min.",
+   "Mélange le yaourt avec le jus de citron vert et du sel.",
+   "Ouvre les patates, garnis de haricots-maïs, de feta émiettée et de sauce."
+  ],
+  "id": "patates-douces-roties-haricots-noirs-et-feta"
+ },
+ {
+  "titre": "Tarte Tatin",
+  "temps": 60,
+  "difficulte": "Moyen",
+  "tags": [
+   "Dessert",
+   "Français",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Pâte feuilletée",
+    "q": 0.167,
+    "u": "pièce"
+   },
+   {
+    "n": "Pommes",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Sucre",
+    "q": 20,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Beurre",
+    "q": 10,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 200 °C.",
+   "Dans un moule allant sur le feu, fais un caramel avec le sucre et le beurre.",
+   "Range les pommes épluchées et coupées en quartiers bien serrées sur le caramel, cuis 10 min sur le feu.",
+   "Couvre avec la pâte en rentrant les bords.",
+   "Enfourne 30 min, laisse tiédir 10 min et retourne sur un plat."
+  ],
+  "id": "tarte-tatin",
+  "photo": {
+   "url": "images/tarte-tatin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_tarte_tatin_(13513714244).jpg",
+   "credit": "Franck Chicot from Nantes, France · CC BY-SA 2.0"
+  }
+ },
+ {
+  "titre": "Mousse au chocolat",
+  "temps": 20,
+  "difficulte": "Facile",
+  "tags": [
+   "Dessert",
+   "Français"
+  ],
+  "ingredients": [
+   {
+    "n": "Chocolat noir pâtissier",
+    "q": 33.333,
+    "u": "g"
+   },
+   {
+    "n": "Œufs",
+    "q": 1,
+    "u": "pièce"
+   },
+   {
+    "n": "Sucre",
+    "q": 5,
+    "u": "g",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Fais fondre le chocolat au bain-marie ou au micro-ondes, laisse tiédir.",
+   "Sépare les blancs des jaunes, mélange les jaunes au chocolat.",
+   "Monte les blancs en neige avec une pincée de sel, ajoute le sucre à la fin.",
+   "Incorpore délicatement les blancs au chocolat en trois fois.",
+   "Mets au frais au moins 4 h."
+  ],
+  "id": "mousse-au-chocolat",
+  "photo": {
+   "url": "images/mousse-au-chocolat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg",
+   "credit": "Lu from Seattle, USA · CC BY 2.0"
+  }
+ },
+ {
+  "titre": "Crumble pommes-poires",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Dessert",
+   "Four"
+  ],
+  "ingredients": [
+   {
+    "n": "Pommes",
+    "q": 0.667,
+    "u": "pièce"
+   },
+   {
+    "n": "Poires",
+    "q": 0.5,
+    "u": "pièce"
+   },
+   {
+    "n": "Farine",
+    "q": 25,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Sucre",
+    "q": 16.667,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Beurre",
+    "q": 16.667,
+    "u": "g"
+   },
+   {
+    "n": "Cannelle",
+    "q": 0.167,
+    "u": "c.à.c",
+    "placard": true
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 180 °C.",
+   "Coupe les fruits en dés et mets-les dans un plat avec la cannelle.",
+   "Sable du bout des doigts la farine, le sucre et le beurre froid en dés.",
+   "Répartis la pâte sur les fruits et enfourne 35 min."
+  ],
+  "id": "crumble-pommes-poires",
+  "photo": {
+   "url": "images/crumble-pommes-poires.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Crumble_and_ice_cream_at_Black_Horse_Inn,_Nuthurst,_West_Sussex,_England.jpg",
+   "credit": "Acabashi · CC BY-SA 4.0"
+  }
+ },
+ {
+  "titre": "Cookies aux pépites de chocolat",
+  "temps": 30,
+  "difficulte": "Facile",
+  "tags": [
+   "Dessert"
+  ],
+  "ingredients": [
+   {
+    "n": "Beurre",
+    "q": 20.833,
+    "u": "g"
+   },
+   {
+    "n": "Sucre",
+    "q": 25,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Œufs",
+    "q": 0.167,
+    "u": "pièce"
+   },
+   {
+    "n": "Farine",
+    "q": 36.667,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Levure chimique",
+    "q": 0.167,
+    "u": "sachet"
+   },
+   {
+    "n": "Pépites de chocolat",
+    "q": 25,
+    "u": "g"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 180 °C.",
+   "Mélange le beurre mou et le sucre, ajoute l'œuf.",
+   "Ajoute la farine, la levure, une pincée de sel puis les pépites.",
+   "Forme des boules sur une plaque avec du papier cuisson en les espaçant.",
+   "Enfourne 10-12 min : ils doivent rester mous au centre."
+  ],
+  "id": "cookies-aux-pepites-de-chocolat",
+  "photo": {
+   "url": "images/cookies-aux-pepites-de-chocolat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:6cookies.JPG",
+   "credit": "Jonathunder · GFDL 1.2"
+  }
+ },
+ {
+  "titre": "Gâteau au yaourt",
+  "temps": 45,
+  "difficulte": "Facile",
+  "tags": [
+   "Dessert",
+   "Brunch",
+   "Économique"
+  ],
+  "ingredients": [
+   {
+    "n": "Yaourt nature",
+    "q": 0.125,
+    "u": "pot"
+   },
+   {
+    "n": "Œufs",
+    "q": 0.375,
+    "u": "pièce"
+   },
+   {
+    "n": "Sucre",
+    "q": 18.75,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Farine",
+    "q": 25,
+    "u": "g",
+    "placard": true
+   },
+   {
+    "n": "Huile",
+    "q": 7.5,
+    "u": "ml",
+    "placard": true
+   },
+   {
+    "n": "Levure chimique",
+    "q": 0.125,
+    "u": "sachet"
+   },
+   {
+    "n": "Citron",
+    "q": 0.125,
+    "u": "pièce"
+   }
+  ],
+  "etapes": [
+   "Préchauffe le four à 180 °C et beurre un moule.",
+   "Verse le yaourt dans un saladier ; le pot sert de mesure.",
+   "Ajoute les œufs, le sucre, la farine, la levure, l'huile et le zeste du citron.",
+   "Verse dans le moule et enfourne 35 min."
+  ],
+  "id": "gateau-au-yaourt"
  }
 ]

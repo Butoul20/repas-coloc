@@ -21,10 +21,12 @@
 <main id="vue"></main>
 <nav class="onglets" aria-label="Navigation">
   <button data-onglet="recettes"><span>📖</span>Recettes</button>
+  <button data-onglet="idees"><span>💡</span>Idées</button>
   <button data-onglet="semaine"><span>📅</span>Semaine<b id="nb-semaine" class="pastille" hidden></b></button>
-  <button data-onglet="courses"><span>🛒</span>Courses</button>
+  <button data-onglet="courses"><span>🛒</span>Courses<b id="pastille-courses" class="pastille" hidden>!</b></button>
 </nav>
 <dialog id="fenetre"></dialog>
+<script src="format.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
