@@ -27,6 +27,51 @@
    "jour": "",
    "faite": false,
    "ajoute": "2026-11-27T16:20:11.769483Z"
+  },
+  {
+   "uid": "9y8i1u5",
+   "recette": "falafels-houmous-et-taboule",
+   "portions": 3,
+   "par": "Matthieu",
+   "jour": "",
+   "faite": false,
+   "ajoute": "2026-12-07T20:49:23.268Z"
+  },
+  {
+   "uid": "1z2a48m",
+   "recette": "chili-sin-carne",
+   "portions": 3,
+   "par": "Matthieu",
+   "jour": "",
+   "faite": false,
+   "ajoute": "2026-12-07T20:49:23.268Z"
+  },
+  {
+   "uid": "qrfjj4n",
+   "recette": "lasagnes-epinards-ricotta",
+   "portions": 3,
+   "par": "Matthieu",
+   "jour": "",
+   "faite": false,
+   "ajoute": "2026-12-07T20:49:23.268Z"
+  },
+  {
+   "uid": "yja5n4d",
+   "recette": "one-pot-pasta-tomate-mozza",
+   "portions": 3,
+   "par": "Matthieu",
+   "jour": "",
+   "faite": false,
+   "ajoute": "2026-12-07T20:49:23.268Z"
+  },
+  {
+   "uid": "ztpdmlt",
+   "recette": "salade-grecque-et-pita",
+   "portions": 3,
+   "par": "Matthieu",
+   "jour": "",
+   "faite": false,
+   "ajoute": "2026-12-07T20:49:23.268Z"
   }
  ],
  "courses": {
@@ -47,7 +92,7 @@
  ],
  "maj": {
   "par": "Matthieu",
-  "le": "2026-12-07T20:49:18.859Z"
+  "le": "2026-12-07T20:49:23.268Z"
  },
  "propositions": {
   "le": "2026-12-07T20:46:53.599Z",
