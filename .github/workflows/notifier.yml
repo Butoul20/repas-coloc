@@ -1,0 +1,18 @@
+# Notifications ntfy quand le statut du panier change (branche etat).
+# Secret du repo : NTFY_TOPIC (sujet ntfy.sh, à garder pour la coloc).
+name: Notifier la coloc
+on:
+  push:
+    branches: [etat]
+    paths: [data/etat.json]
+jobs:
+  notifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Comparer avant / après et notifier
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          AVANT: ${{ github.event.before }}
+        run: python3 outils/notifier.py
